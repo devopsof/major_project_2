@@ -1,0 +1,5 @@
+- name: Self-healing NGINX
+  hosts: local
+  tasks:
+    - name: Restart NGINX if down
+      command: ./scripts/restart_nginx.sh
